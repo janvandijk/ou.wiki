@@ -2,7 +2,7 @@
 
 ## leereenheid 1
 
-### C.I.A.
+### 1.1 C.I.A.
 - Confidentiality
   - Encryption
   - Access Control
@@ -17,19 +17,46 @@
   - Physical Protections
   - Computational Redundancies
 
-### A.A.A
+### 1.2 A.A.A
 - Assurance
   - Policies
   - Permissions
   - Protections
 - Authenticity
-
 - Anonymity
+  - Aggregation
+  - Mixing
+  - Proxies
+  - Pseudonyms
 
-### Threats
+### 1.3 Threats
 - eavesdropping
+  - attack on confidentiality
 - alteration
+  - attack on data integrity
 - denial-of-service
+  - attack on availability
 - masquerading
-- repudiation of correlation / traceback
+  - attack on authenticity
+  - fishing --> attack on on confidentiality and/or anonymity
+- repudiation
+  - attack on assurance
+- correlation / traceback
+  - attack on anonymity
+
+### 1.4 Security Principles
+_Saltzer & Schroeder_
+
+- Economy of mechanism
+- Fail-safe defaults
+- Complete mediation
+- Open design
+- Separation of privilege
+- Least privilege
+- Least common mechanism
+- Psychological acceptability
+- Work factor
+- Compromise recording
+
+
 
