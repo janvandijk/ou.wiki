@@ -4,12 +4,26 @@
 
 ### C.I.A.
 - Confidentiality
+  - Encryption
+  - Access Control
+  - Authentication
+  - Authoridzation
+  - Physical Security
 - Integrity
+  - Backups
+  - Checksums
+  - Data Correcting Codes
 - Availability
+  - Physical Protections
+  - Computational Redundancies
 
 ### A.A.A
 - Assurance
+  - Policies
+  - Permissions
+  - Protections
 - Authenticity
+
 - Anonymity
 
 ### Threats
